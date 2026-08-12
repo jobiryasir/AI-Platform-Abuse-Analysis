@@ -45,3 +45,11 @@ $ cat defense_architecture.log
 [+] Domain Reputation Filters    # Instant blocking of throwaway/disposable MX record domains.
 [+] Behavioral Rate Limiting     # Monitoring high-frequency access patterns across geographically similar pools.
 [+] CAPTCHA & Risk Scoring       # Escalating verification friction based on dynamic threat scores.
+```
+---
+
+## 📜 License
+
+This project is licensed under the MIT License - see the [LICENSE](LICENSE) file for details.
+
+Developed & Maintained by [@jobiryasir](https://github.com/jobiryasir) 🛡️
