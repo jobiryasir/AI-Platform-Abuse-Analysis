@@ -33,3 +33,15 @@ Vector-0x03:
   Component: Virtual & Public SMS Gateways
   Mechanism: Routing SMS OTPs through temporary VOIP or rental phone numbers.
   Target Barrier: Phone Number Verification & Carrier Checks
+```
+```
+🛡️ Platform Countermeasures & Anti-Fraud Mechanisms
+
+How enterprise AI infrastructure detects and prevents these multi-account creation attempts:
+
+$ cat defense_architecture.log
+[+] IP & ISP Reputation Scoring  # Flagging known VOIP ranges, datacenter IPs, and commercial proxies.
+[+] Advanced Fingerprinting      # Detecting browser inconsistency (Canvas, AudioContext, Font Enumeration).
+[+] Domain Reputation Filters    # Instant blocking of throwaway/disposable MX record domains.
+[+] Behavioral Rate Limiting     # Monitoring high-frequency access patterns across geographically similar pools.
+[+] CAPTCHA & Risk Scoring       # Escalating verification friction based on dynamic threat scores.
